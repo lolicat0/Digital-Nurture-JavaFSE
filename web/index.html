@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Community Event Portal</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header id="mainHeader">
+
+        <div class="logo">
+            Community Event Portal
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <div id="welcomeBanner">
+
+            Welcome to our Community Portal
+
+            <span style="color:#ff4d4d;font-weight:bold;">
+                Special Offer: Free Workshop Entry!
+            </span>
+
+        </div>
+
+        <h1>Building Strong Communities Together</h1>
+
+        <p>
+            Join exciting workshops, awareness programs,
+            sports events, cultural festivals and more.
+        </p>
+
+        <button onclick="findLocation()" class="btn">
+            Find Nearby Events
+        </button>
+
+        <div id="locationOutput"></div>
+
+    </section>
+
+    <!-- Upcoming Events -->
+
+    <section id="events">
+
+        <h2>Upcoming Events</h2>
+
+        <div id="eventContainer" class="event-grid">
+
+        </div>
+
+    </section>
+
+    <!-- Gallery -->
+
+    <section id="gallery">
+<h2>Event Gallery</h2>
+
+<div class="gallery-grid">
+
+<figure>
+<img src="images/event1.jpg"
+class="galleryImg"
+ondblclick="enlargeImage(this)">
+<figcaption>Community Food Festival 2025</figcaption>
+</figure>
+
+<figure>
+<img src="images/event2.jpg"
+class="galleryImg"
+ondblclick="enlargeImage(this)">
+<figcaption>Annual Music Night</figcaption>
+</figure>
+
+<figure>
+<img src="images/event3.jpg"
+class="galleryImg"
+ondblclick="enlargeImage(this)">
+<figcaption>Sports Championship</figcaption>
+</figure>
+
+<figure>
+<img src="images/event4.jpg"
+class="galleryImg"
+ondblclick="enlargeImage(this)">
+<figcaption>Coding Workshop</figcaption>
+</figure>
+
+<figure>
+<img src="images/event5.jpeg"
+class="galleryImg"
+ondblclick="enlargeImage(this)">
+<figcaption>Health Awareness Camp</figcaption>
+</figure>
+
+<figure>
+<img src="images/event6.jpg"
+class="galleryImg"
+ondblclick="enlargeImage(this)">
+<figcaption>Community Volunteer Drive</figcaption>
+</figure>
+
+</div>
+</section>
+
+    <!-- Registration -->
+
+    <section id="register">
+
+        <h2>Event Registration</h2>
+
+        <form id="registrationForm">
+
+            <input type="text" name="name"
+                placeholder="Full Name" required autofocus>
+
+            <input type="email" name="email"
+                placeholder="Email Address" required>
+
+            <input type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                onblur="validatePhone()">
+
+            <input type="date" required>
+
+            <select id="eventType" onchange="showFee()">
+
+                <option value="">Select Event</option>
+
+                <option value="Music">
+                    Music Festival
+                </option>
+
+                <option value="Workshop">
+                    Coding Workshop
+                </option>
+
+                <option value="Sports">
+                    Sports Meet
+                </option>
+
+            </select>
+
+            <p id="feeDisplay"></p>
+
+            <textarea id="feedback"
+                placeholder="Enter Feedback"
+                onkeyup="countCharacters()"></textarea>
+
+            <p id="charCount">0 Characters</p>
+            <p id="selectedEvent"></p>
+            <p id="feeDisplay"></p>
+
+            <button type="submit"
+                onclick="showConfirmation()"
+                class="btn">
+                Register
+            </button>
+
+            <button type="button"
+                onclick="clearPreferences()"
+                class="clear-btn">
+                Clear Preferences
+            </button>
+
+            <output id="outputMessage"></output>
+
+        </form>
+
+    </section>
+
+    <!-- Table -->
+
+    <section>
+
+        <h2>Admin Event Schedule</h2>
+
+        <table class="adminTable">
+
+            <tr>
+                <th>Event</th>
+                <th>Date</th>
+                <th>Seats</th>
+            </tr>
+
+            <tr>
+                <td>Music Festival</td>
+                <td>25 June</td>
+                <td>120</td>
+            </tr>
+
+            <tr>
+                <td>Workshop</td>
+                <td>28 June</td>
+                <td>50</td>
+            </tr>
+
+            <tr>
+                <td>Sports Meet</td>
+                <td>30 June</td>
+                <td>80</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- Bulletin -->
+
+    <section>
+
+        <h2>Community Bulletin</h2>
+
+        <div class="newsColumn">
+
+            Our city council is organizing multiple community
+            events to encourage learning, networking,
+            fitness and social engagement. Residents can
+            participate in coding workshops, music festivals,
+            sports tournaments and volunteer drives.
+            This section demonstrates CSS3 multi-column
+            newspaper-style layout.
+
+        </div>
+
+    </section>
+
+    <!-- Video -->
+
+    <section>
+
+<h2>Event Promo Video</h2>
+
+<p class="videoDesc">
+
+Watch highlights from our previous
+community events including workshops,
+sports competitions and cultural festivals.
+
+</p>
+
+<video width="100%"
+controls
+oncanplay="videoReady()">
+
+<source
+src="https://www.w3schools.com/html/mov_bbb.mp4"
+type="video/mp4">
+
+</video>
+
+<p id="videoMessage"></p>
+
+</section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email : info@communityportal.com</p>
+
+        <p>Phone : +91 9876543210</p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Community Event Portal
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

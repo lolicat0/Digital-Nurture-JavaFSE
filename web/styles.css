@@ -1,0 +1,241 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f7fc;
+color:#333;
+}
+
+#mainHeader{
+background:#003366;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#4fc3f7;
+}
+
+.hero{
+background:white;
+padding:80px 10%;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+color:#003366;
+margin:20px 0;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+#welcomeBanner{
+background:#e3f2fd;
+padding:15px;
+border-radius:10px;
+}
+
+.btn{
+background:#007bff;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+}
+
+section{
+padding:60px 8%;
+}
+
+h2{
+margin-bottom:25px;
+color:#003366;
+}
+
+.event-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.eventCard{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.eventCard button{
+margin-top:10px;
+background:#003366;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.galleryImg{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+transition:.4s;
+cursor:pointer;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,.15);
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+select,
+textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+input:focus{
+outline:3px solid #90caf9;
+}
+
+.adminTable{
+width:100%;
+border-collapse:collapse;
+}
+
+.adminTable th,
+.adminTable td{
+border:1px solid #ddd;
+padding:12px;
+text-align:center;
+}
+
+.adminTable th{
+background:#003366;
+color:white;
+}
+
+.adminTable tr:nth-child(even){
+background:#f1f1f1;
+}
+
+.newsColumn{
+column-count:2;
+column-gap:30px;
+column-rule:1px solid gray;
+}
+
+video{
+border-radius:12px;
+}
+
+footer{
+background:#003366;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.clear-btn{
+background:#dc3545;
+color:white;
+padding:12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+
+#mainHeader{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+text-align:center;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+.newsColumn{
+column-count:1;
+}
+
+figure{
+background:white;
+padding:10px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+figcaption{
+text-align:center;
+font-weight:600;
+margin-top:10px;
+}
+
+.location-card{
+background:white;
+padding:20px;
+border-radius:12px;
+margin-top:20px;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.videoDesc{
+font-size:18px;
+margin-bottom:15px;
+}
+
+}
